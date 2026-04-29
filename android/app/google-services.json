@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114704618111",
+    "project_id": "fitness-ai-app-f98ab",
+    "storage_bucket": "fitness-ai-app-f98ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114704618111:android:6851ccdf5763328566a54a",
+        "android_client_info": {
+          "package_name": "com.example.fitness_ai_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASgbMBj4qf6OIRDFwaBArdJwqNeHBbOrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
